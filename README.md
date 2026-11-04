@@ -1,3 +1,10 @@
+# ⚠️ No longer maintained
+
+**This project is no longer maintained. Its dependencies have known security issues, and they will not be fixed. The repository is archived and read-only.
+If you use this package, please evaluate the risk for your situation and consider an alternative.**
+
+---
+
 # react-native-carousel-pager
 [![Version](https://img.shields.io/npm/v/react-native-carousel-pager.svg)](https://www.npmjs.com/package/react-native-carousel-pager)
 [![npm](https://img.shields.io/npm/dm/react-native-carousel-pager.svg)](https://www.npmjs.com/package/react-native-carousel-pager)
